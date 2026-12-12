@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="step-2.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=SafeWalk-Object-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="step-2.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=SafeWalk-Object-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a name="-실험-구성과-기록"></a>
@@ -18,8 +17,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -27,7 +24,6 @@
 | 구분 | 동작·조건과 확인 범위 |
 | :---: | :--- |
 | **공통 탐지 클래스** | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
-
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
@@ -45,7 +41,6 @@
 | **자료·학습 처리 흐름** | 처리 — 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
 | **설정·지표·모델 출력** | 출력 — 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
-
 ### LEVEL 1 · 준비하고 확인할 것
 
 | 구분 | 동작·조건과 확인 범위 |
@@ -55,7 +50,6 @@
 | **COCO 추가 의존성** | COCO 분기는 fiftyone이 별도로 필요합니다. |
 | **노트북·셀 열람 순서** | 최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. |
 | **재생성 경로·원본 보존** | 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다. |
-
 
 #### LEVEL 1 · 분할·학습·평가를 읽는 순서
 
@@ -79,7 +73,6 @@
 | **현재·이전 노트북 구분** | 3. 현재 노트북과 이전 도커 버전 노트북을 구분해 셀·설정 차이를 읽습니다. |
 | **기존·신규 지표 분리** | 4. 저장된 에폭 지표를 확인하고 새로운 학습 출력과 섞지 않습니다. |
 
-
 ### LEVEL 1 · 결과와 주의할 범위
 
 | 구분 | 동작·조건과 확인 범위 |
@@ -88,17 +81,13 @@
 | **시험·모델 선택 독립성** | 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. |
 | **위험 문구의 한계** | 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다. |
 
-
 | 상황 | 확인할 내용 |
 | :---: | :--- |
 | **다운로드 인증 실패** | 본인 환경변수·프로젝트·버전·이용 조건을 확인합니다. |
 | **클래스 ID 불일치** | class_map의 이름과 실제 원본 라벨을 대조합니다.<br>정렬 순서 fallback의 실행 여부를 확인합니다. |
 | **웹캠 창 표시 실패** | 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다. |
 
-
-
 [자료 폴더](../../pbl2-main) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -106,8 +95,6 @@
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -150,7 +137,7 @@ COCO 분기는 fiftyone이 별도로 필요합니다.
 
 #### LEVEL 2 · 분할·학습·평가를 읽는 순서
 
-**원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.**
+원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.
 
 YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다.
 
@@ -166,7 +153,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.
 
 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
@@ -182,9 +169,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 **확인할 내용:** 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다.
 
-
 [자료 폴더](../../pbl2-main) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -192,8 +177,6 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -211,7 +194,7 @@ COCO 분기는 fiftyone이 별도로 필요합니다.
 
 #### LEVEL 3 · 분할·학습·평가를 읽는 순서
 
-**원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.**
+원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.
 
 YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다.
 
@@ -240,7 +223,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.
 
 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
@@ -256,7 +239,6 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 **확인할 내용:** 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다.
 
-
 ### LEVEL 3 · 실행 전 대조할 차수 조건
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
@@ -269,15 +251,12 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 
 [자료 폴더](../../pbl2-main) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -308,7 +287,7 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.**
+Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.
 
 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
 
@@ -318,7 +297,7 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 
 #### LEVEL 4 · 분할·학습·평가를 읽는 순서
 
-**원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.**
+원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.
 
 YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다.
 
@@ -348,7 +327,6 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 **확인할 내용:** 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다.
 
-
 ### LEVEL 4 · 재현과 전체 비교
 
 1. configs의 공통 8 클래스·클래스별 YAML을 읽습니다.
@@ -367,27 +345,20 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../pbl2-main) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 8 클래스 통합 실험의 구성과 기록을 정리했습니다.
-
 
 **기술 분류:** Python·Jupyter·Ultralytics YOLOv8x·PyTorch·8 클래스 탐지
 
 [핵심 기능](#features) · [사용 흐름](#usage) · [자료 구성](#structure) · [준비와 실행](#setup) · [결과 읽기](#results) · [직전 변경](#changes)
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../pbl2-main) · [← 이전: 기본 노트북](../materials/001-step-1/README.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -396,8 +367,6 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -417,10 +386,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 **이 차수에서 확인할 내용:** 추론·영상 데모·내보내기 경로는 학습과 별도이며 실제 장치 환경과 가중치가 필요합니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -434,8 +400,6 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1. configs의 공통 8 클래스·클래스별 YAML을 읽습니다.
@@ -446,8 +410,6 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실제 자료 구성
 
@@ -461,8 +423,6 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -474,11 +434,9 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.**
+Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.
 
 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
 
@@ -488,7 +446,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 ### 분할·학습·평가를 읽는 순서
 
-**원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.**
+원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다.
 
 YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다.
 
@@ -506,17 +464,13 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
-**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.
 
 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -532,12 +486,9 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 **확인할 내용:** 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다.
 
-
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -588,4 +539,3 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../pbl2-main) · [← 이전: 기본 노트북](../materials/001-step-1/README.md)
 
 </details>
-

@@ -1,22 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="safewalk-project"></a>
-<h1 align="center" id="project-title">SafeWalk Project</h1>
-<p align="center">Combine pedestrian datasets to detect eight object classes.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=SafeWalk-Object-Detection-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">SafeWalk Project</h1>
+<p>Combine pedestrian datasets to detect eight object classes.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=SafeWalk-Object-Detection-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-safewalk-project"></a>
 
-
-
 This project combines multiple datasets to detect 8 classes in pedestrian environments.
 
 <!-- project-levels:start -->
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Choose a reading level
 
@@ -31,7 +26,6 @@ This project combines multiple datasets to detect 8 classes in pedestrian enviro
 Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
 
-
 **Technical field:** Computer vision › Deep-learning object detection › Multiple datasets combined into 8 classes
 
 `Python`
@@ -45,8 +39,6 @@ Every guide covers the same project and all revisions. The existing detailed con
 <a name="implementation-details"></a>
 
 <a name="-노트북-셀과-실험-기록의-연결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## How notebook cells connect to experiment records
 
@@ -82,10 +74,7 @@ Warning messages depend on the type of object detected; they do not calculate di
 
 [Code, conditions, observations, and full comparisons for every revision (Korean source)](../docs/REVISION_INDEX.md)
 
-
 <a name="️-차수와-자료-둘러보기"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Browse revisions and materials
 
@@ -96,20 +85,15 @@ Warning messages depend on the type of object detected; they do not calculate di
 | **Base notebook** | [Material folder](../docs/materials/001-step-1) · [Original file](../safewalk_train_v8_fixed%20%281%29.ipynb) | [Details (Korean source)](../docs/materials/001-step-1/README.md)<br>[Full comparison and scope](../docs/revisions/step-1.patch) |
 | **Experiment configuration and records** | [Material folder](../pbl2-main) | [Details (Korean source)](../docs/revisions/step-2.md)<br>[Full comparison and scope](../docs/revisions/step-2.patch) |
 
-
 <a name="overview"></a>
 
 <a name="‍-제가-구현한-부분"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## My implementation
 
 I organized dataset mapping and integration for 8 pedestrian-environment classes, YOLO training/evaluation notebooks, and experiment records.
 
 <a name="-주요-개발-내용"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main development work
 
@@ -128,8 +112,6 @@ The starting model is chosen using test results. Performance evaluation independ
 
 <a name="-입력처리출력"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input, processing, and output
 
 | Stage | What this project covers |
@@ -138,14 +120,11 @@ The starting model is chosen using test results. Performance evaluation independ
 | **Processing** | Unified class IDs, YOLOv8x per-class training, and joint fine-tuning |
 | **Output** | 8-class detection, evaluation, and video demos |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Project overview
 
@@ -179,8 +158,6 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -199,11 +176,9 @@ flowchart LR
 
 <a name="-주요-기술"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Main technologies
 
-**Data preparation and model training use Ultralytics YOLO, PyTorch, OpenCV, Roboflow, pandas, Matplotlib, and PyYAML.**
+Data preparation and model training use Ultralytics YOLO, PyTorch, OpenCV, Roboflow, pandas, Matplotlib, and PyYAML.
 
 The notebook's default model is YOLOv8x, with a branch that selects batch size according to GPU memory.
 
@@ -212,8 +187,6 @@ Each dataset's `class_map` maps similar label names to common classes. For examp
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Quick start
 
@@ -241,8 +214,6 @@ Data merge/split cells delete and recreate results under `merged`, `processed`, 
 <a name="data-settings"></a>
 
 <a name="-데이터-구성과-클래스"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Data and classes
 
@@ -293,7 +264,6 @@ Data merge/split cells delete and recreate results under `merged`, `processed`, 
 
 **Code setting:** 10 warm-up inferences followed by 100 repeated inferences on one random image
 
-
 The split cell is titled 7:2:1, but actual ratios depend on the forced test allocation and 74:21 split above.
 
 It does not always secure 100 test images.
@@ -315,8 +285,6 @@ Evaluating actual pedestrian safety requires device-specific processing speed, p
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Troubleshooting
 
