@@ -15,15 +15,18 @@
 여러 데이터셋을 통합해 보행 환경의 8개 클래스를 탐지합니다.
 
 <!-- project-levels:start -->
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 읽는 수준 선택
 
 | 수준 | 이 안내에서 읽을 내용 |
-| --- | --- |
-| [LEVEL 1 - Beginner](docs/읽기안내/레벨1.md) | 낯선 용어를 풀어 쓰며 실제 동작·예시·오해하기 쉬운 범위를 읽습니다. |
-| [LEVEL 2 - Explorer](docs/읽기안내/레벨2.md) | 입력·처리·출력과 기능 사이의 연결, 차수 변화를 따라갑니다. |
-| [LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md) | 준비 조건·사용 순서·설정·결과 및 실패 확인 방법을 읽습니다. |
-| [LEVEL 4 - Advanced](docs/읽기안내/레벨4.md) | 모듈 설계·상태 전이·검증 경계와 구현 선택을 검토합니다. |
-| [LEVEL 5 - Expert](docs/읽기안내/레벨5.md) | 실제 코드·프로토콜·설정값·전체 비교와 측정 근거를 대조합니다. |
+| :--- | :--- |
+| **[LEVEL 1 - Beginner](docs/읽기안내/레벨1.md)** | 낯선 용어를 풀어 쓰며 실제 동작·예시·오해하기 쉬운 범위를 읽습니다. |
+| **[LEVEL 2 - Explorer](docs/읽기안내/레벨2.md)** | 입력·처리·출력과 기능 사이의 연결, 차수 변화를 따라갑니다. |
+| **[LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md)** | 준비 조건·사용 순서·설정·결과 및 실패 확인 방법을 읽습니다. |
+| **[LEVEL 4 - Advanced](docs/읽기안내/레벨4.md)** | 모듈 설계·상태 전이·검증 경계와 구현 선택을 검토합니다. |
+| **[LEVEL 5 - Expert](docs/읽기안내/레벨5.md)** | 실제 코드·프로토콜·설정값·전체 비교와 측정 근거를 대조합니다. |
 
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
@@ -42,6 +45,9 @@
 <a name="implementation-details"></a>
 
 <a name="-노트북-셀과-실험-기록의-연결"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 노트북 셀과 실험 기록의 연결
 
 데이터 다운로드→원본 클래스명/ID 매핑→YOLO bbox 병합→분할→클래스별 학습→시작 모델 선택→전체 미세조정→평가/추론/내보내기의 순서입니다.
@@ -72,24 +78,33 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 
 
 <a name="️-차수와-자료-둘러보기"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 차수와 자료 둘러보기
 
 [**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md)
 
 | 차수·자료 | 자료 폴더·원본 | 상세 설명 · 직전 비교·범위 |
-| --- | --- | --- |
-| 기본 노트북 | [자료 폴더](docs/materials/001-step-1) · [원본 파일](safewalk_train_v8_fixed%20%281%29.ipynb) | [상세 설명](docs/materials/001-step-1/README.md)<br>[전체 비교·범위](docs/revisions/step-1.patch) |
-| 실험 구성과 기록 | [자료 폴더](pbl2-main) | [상세 설명](docs/revisions/step-2.md)<br>[전체 비교·범위](docs/revisions/step-2.patch) |
+| :---: | :--- | :--- |
+| **기본 노트북** | [자료 폴더](docs/materials/001-step-1) · [원본 파일](safewalk_train_v8_fixed%20%281%29.ipynb) | [상세 설명](docs/materials/001-step-1/README.md)<br>[전체 비교·범위](docs/revisions/step-1.patch) |
+| **실험 구성과 기록** | [자료 폴더](pbl2-main) | [상세 설명](docs/revisions/step-2.md)<br>[전체 비교·범위](docs/revisions/step-2.patch) |
 
 
 <a name="overview"></a>
 
 <a name="‍-제가-구현한-부분"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제가 구현한 부분
 
 보행 환경 8개 클래스의 데이터셋 매핑·통합, YOLO 학습·평가 노트북과 실험 기록을 정리했습니다.
 
 <a name="-주요-개발-내용"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 개발 내용
 
 보행 안전 관련 8개 객체의 학습·평가 노트북과 실행 자료를 보관합니다.
@@ -106,13 +121,16 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 <a name="input-processing-output"></a>
 
 <a name="-입력처리출력"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 단계 | 이 프로젝트에서 다루는 내용 |
-| --- | --- |
-| 입력 | Roboflow·COCO 등 객체 영상과 라벨 |
-| 처리 | 클래스 ID 통합, YOLOv8x 클래스별 학습과 전체 미세조정 |
-| 출력 | 8 클래스 탐지·평가·영상 데모 |
+| :---: | :--- |
+| **입력** | Roboflow·COCO 등 객체 영상과 라벨 |
+| **처리** | 클래스 ID 통합, YOLOv8x 클래스별 학습과 전체 미세조정 |
+| **출력** | 8 클래스 탐지·평가·영상 데모 |
 
 
 ---
@@ -120,6 +138,9 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 프로젝트 소개
 
 보행환경의 여러 객체를 하나의 분류 체계로 묶어 탐지 모델을 학습하는 프로젝트입니다.
@@ -127,14 +148,14 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 SafeWalk는 보행 환경을 구성하는 여덟 종류의 객체를 YOLO로 탐지하기 위한 학습 노트북입니다. Roboflow와 COCO 등 서로 다른 데이터의 클래스 표기를 공통 ID로 바꿔 통합하는 부분을 포함합니다.
 
 | 기능 | 구현 내용 |
-| --- | --- |
-| 데이터 준비 | 여러 탐지 데이터셋의 다운로드·정리 |
-| 클래스 통합 | 원본 라벨 이름을 공통 8 클래스 ID에 매핑 |
-| 학습 단계 | 클래스별 학습과 통합 미세조정 구성 |
-| 장치 설정 | GPU 확인 및 메모리에 따른 배치 크기 선택 |
-| 결과 확인 | 학습 기록·그래프·모델 출력 |
-| 변환 경로 | 노트북의 추론·내보내기 실험 구성 |
-| 영상 데모 | `SafeWalkDetector`의 웹캠·동영상·이미지 폴더 추론 |
+| :---: | :--- |
+| **데이터 준비** | 여러 탐지 데이터셋의 다운로드·정리 |
+| **클래스 통합** | 원본 라벨 이름을 공통 8 클래스 ID에 매핑 |
+| **학습 단계** | 클래스별 학습과 통합 미세조정 구성 |
+| **장치 설정** | GPU 확인 및 메모리에 따른 배치 크기 선택 |
+| **결과 확인** | 학습 기록·그래프·모델 출력 |
+| **변환 경로** | 노트북의 추론·내보내기 실험 구성 |
+| **영상 데모** | `SafeWalkDetector`의 웹캠·동영상·이미지 폴더 추론 |
 
 ```mermaid
 flowchart LR
@@ -149,6 +170,9 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a name="-저장소-구성"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 저장소 구성
 
 ```text
@@ -166,15 +190,23 @@ flowchart LR
 - [버전 기록](docs/VERSIONS.md).
 
 <a name="-주요-기술"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 기술
 
-데이터를 준비하고 모델을 학습하는 데 Ultralytics YOLO, PyTorch, OpenCV, Roboflow, pandas, Matplotlib, PyYAML을 사용합니다. 노트북의 기본 모델은 YOLOv8x이며, GPU 메모리에 따라 배치 크기를 정하는 분기가 있습니다.
+**데이터를 준비하고 모델을 학습하는 데 Ultralytics YOLO, PyTorch, OpenCV, Roboflow, pandas, Matplotlib, PyYAML을 사용합니다.**
+
+노트북의 기본 모델은 YOLOv8x이며, GPU 메모리에 따라 배치 크기를 정하는 분기가 있습니다.
 
 데이터셋별 `class_map`에서 비슷한 이름의 라벨을 공통 클래스로 매핑합니다. 예를 들어 보행자 표기나 계단·횡단보도의 여러 명칭을 통합하므로, 실제 다운로드한 버전의 라벨과 매핑이 일치하는지 확인해야 합니다.
 
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 빠른 시작
 
 ```powershell
@@ -199,10 +231,13 @@ COCO 다운로드 분기는 `fiftyone.zoo`를 사용하지만 첫 설치 셀의 
 <a name="data-settings"></a>
 
 <a name="-데이터-구성과-클래스"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 데이터 구성과 클래스
 
 | ID | 클래스 | 의미 |
-| --- | --- | --- |
+| ---: | :--- | :--- |
 | 0 | `bicycle` | 자전거 |
 | 1 | `kickboard` | 킥보드 |
 | 2 | `bollard` | 볼라드 |
@@ -213,6 +248,7 @@ COCO 다운로드 분기는 `fiftyone.zoo`를 사용하지만 첫 설치 셀의 
 | 7 | `people` | 보행자 |
 
 <a name="️-실제-학습-설정"></a>
+
 ### 실제 학습 설정
 
 **단계:** 병합
@@ -248,9 +284,13 @@ COCO 다운로드 분기는 `fiftyone.zoo`를 사용하지만 첫 설치 셀의 
 **코드 설정:** 무작위 이미지 한 장으로 준비 추론 10회 뒤 반복 추론 100회
 
 
-분할 셀의 제목은 7:2:1이지만 실제 비율은 위의 강제 테스트 배정과 74:21 분할에 따라 달라집니다. 테스트 이미지를 항상 100장 확보하는 것도 아닙니다. 또한 Phase 1의 테스트 평가 값으로 Phase 2 시작 모델을 선택하므로, 같은 테스트셋의 최종 값에는 모델 선택의 영향이 포함됩니다.
+분할 셀의 제목은 7:2:1이지만 실제 비율은 위의 강제 테스트 배정과 74:21 분할에 따라 달라집니다. 테스트 이미지를 항상 100장 확보하는 것도 아닙니다.
 
-데이터 이름 매핑에 일치 항목이 하나도 없을 때는 원본 ID와 대상 ID의 정렬 순서로 연결하는 fallback이 있습니다. 해당 경로가 쓰였는지 출력된 ID 매핑을 확인해야 합니다. 데이터 원본별 train·valid·test는 한데 모아 재분할하며, 이미지 내용의 중복 검출은 이 분할 코드에 없습니다.
+또한 Phase 1의 테스트 평가 값으로 Phase 2 시작 모델을 선택하므로, 같은 테스트셋의 최종 값에는 모델 선택의 영향이 포함됩니다.
+
+데이터 이름 매핑에 일치 항목이 하나도 없을 때는 원본 ID와 대상 ID의 정렬 순서로 연결하는 fallback이 있습니다. 해당 경로가 쓰였는지 출력된 ID 매핑을 확인해야 합니다.
+
+데이터 원본별 train·valid·test는 한데 모아 재분할하며, 이미지 내용의 중복 검출은 이 분할 코드에 없습니다.
 
 `SafeWalkDetector`는 자전거·킥보드·자동차·오토바이 탐지에 주의 문구를 표시합니다. 거리를 계산하거나 충돌 위험을 예측하는 로직은 아닙니다. TensorRT 변환은 CUDA 환경에서 FP16 엔진을 생성하는 별도 단계이며, 속도 비교는 자신이 실행한 장치의 결과를 사용합니다.
 
@@ -259,19 +299,22 @@ COCO 다운로드 분기는 `fiftyone.zoo`를 사용하지만 첫 설치 셀의 
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
-| --- | --- |
-| Roboflow 인증 오류 | 본인의 환경변수와 해당 데이터셋 접근 권한 |
-| 데이터 다운로드 실패 | 프로젝트·버전의 존재와 다운로드 조건 |
-| GPU 메모리 부족 | 모델 크기·배치 크기·장치 메모리 |
-| 클래스 수가 다름 | 원본 라벨과 공통 `class_map` 매핑 |
-| Linux 명령 실패 | CUDA 경로 수정 셀의 운영체제 전제 |
-| COCO 분기를 건너뜀 | `fiftyone` 설치와 다운로드 오류 로그 |
-| 웹캠 창을 열 수 없음 | 설치 셀은 `opencv-python-headless`를 사용하므로 GUI 표시용 OpenCV 환경 필요 |
-| 영상의 한글 표시가 깨짐 | `cv2.putText`의 기본 Hershey 글꼴은 한글용 Matplotlib 설정과 별개 |
-| 목표보다 성능이 낮음 | 클래스 분포·분할·실제 학습 로그를 함께 확인 |
+| :--- | :--- |
+| **Roboflow 인증 오류** | 본인의 환경변수와 해당 데이터셋 접근 권한 |
+| **데이터 다운로드 실패** | 프로젝트·버전의 존재와 다운로드 조건 |
+| **GPU 메모리 부족** | 모델 크기·배치 크기·장치 메모리 |
+| **클래스 수가 다름** | 원본 라벨과 공통 `class_map` 매핑 |
+| **Linux 명령 실패** | CUDA 경로 수정 셀의 운영체제 전제 |
+| **COCO 분기를 건너뜀** | `fiftyone` 설치와 다운로드 오류 로그 |
+| **웹캠 창을 열 수 없음** | 설치 셀은 `opencv-python-headless`를 사용하므로 GUI 표시용 OpenCV 환경 필요 |
+| **영상의 한글 표시가 깨짐** | `cv2.putText`의 기본 Hershey 글꼴은 한글용 Matplotlib 설정과 별개 |
+| **목표보다 성능이 낮음** | 클래스 분포·분할·실제 학습 로그를 함께 확인 |
 
 ---
 

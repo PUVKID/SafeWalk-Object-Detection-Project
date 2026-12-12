@@ -5,8 +5,17 @@
 <!-- ky-reader:end -->
 
 <a name="-기본-노트북"></a>
+
 # 기본 노트북
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+<div align="center">
+
 [원본 파일의 구조·처리·환경·결과·전체 비교 안내](../materials/001-step-1/README.md)
+
+</div>
+
 
 [원본 파일](../../safewalk_train_v8_fixed%20%281%29.ipynb)은 기존 위치에서 보존합니다. 안내 폴더는 문서 자료이며 실행 코드를 이동한 폴더가 아닙니다.

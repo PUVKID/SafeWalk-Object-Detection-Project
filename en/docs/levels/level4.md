@@ -6,6 +6,11 @@
 
 # SafeWalk · Level 4 — Advanced
 
-Check coordinate conversions after resize and padding. Inspect small, partially hidden objects separately.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Check coordinate conversions after resize and padding.**
+
+Inspect small, partially hidden objects separately.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)

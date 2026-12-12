@@ -6,6 +6,11 @@
 
 # SafeWalk · Level 3 — Practitioner
 
-Inspect sample boxes after merging labels. Verify the class index against the final class list before running evaluation.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Inspect sample boxes after merging labels.**
+
+Verify the class index against the final class list before running evaluation.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)

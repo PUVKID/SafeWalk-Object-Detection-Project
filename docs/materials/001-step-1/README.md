@@ -7,6 +7,7 @@
 <div align="center">
 
 <a name="-기본-노트북"></a>
+
 # 기본 노트북
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
@@ -22,83 +23,86 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 프로젝트 전체의 설명은 [LEVEL 1 - Beginner](../../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)부터 [LEVEL 5 - Expert](../../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)까지 같은 범위로 연결됩니다.
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
 | 구분 | 동작·조건과 확인 범위 |
-| --- | --- |
-| 공통 탐지 클래스 | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
+| :---: | :--- |
+| **공통 탐지 클래스** | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
 
 
 ### LEVEL 1 · 실제 동작을 따라 읽기
 
 | 구분 | 동작·조건과 확인 범위 |
-| --- | --- |
-| 공통 탐지 클래스 | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
-| 클래스별·통합 학습 | Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 150 epoch 미세 조정을 구성합니다. |
-| 실제 자료 분할 | 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. |
-| 표제·실제 분할 차이 | 표제의 7:2:1과 실제 배정은 다릅니다. |
-| 추론·내보내기 준비 | 추론·영상 데모·내보내기 경로는 학습과 별도이며 실제 장치 환경과 가중치가 필요합니다. |
-| CSV의 뜻 | CSV는 값을 쉼표로 나눈 표 파일입니다. |
-| epoch의 뜻 | epoch는 학습 자료를 한 차례 순회하는 단위입니다. |
-| bbox의 뜻 | bbox는 물체를 둘러싼 사각형 위치와 크기를 나타내는 표기입니다. |
-| 입력 자료·매핑 | 입력 — Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
-| 자료·학습 처리 흐름 | 처리 — 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
-| 설정·지표·모델 출력 | 출력 — 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
+| :---: | :--- |
+| **공통 탐지 클래스** | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
+| **클래스별·통합 학습** | Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 150 epoch 미세 조정을 구성합니다. |
+| **실제 자료 분할** | 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. |
+| **표제·실제 분할 차이** | 표제의 7:2:1과 실제 배정은 다릅니다. |
+| **추론·내보내기 준비** | 추론·영상 데모·내보내기 경로는 학습과 별도이며 실제 장치 환경과 가중치가 필요합니다. |
+| **CSV의 뜻** | CSV는 값을 쉼표로 나눈 표 파일입니다. |
+| **epoch의 뜻** | epoch는 학습 자료를 한 차례 순회하는 단위입니다. |
+| **bbox의 뜻** | bbox는 물체를 둘러싼 사각형 위치와 크기를 나타내는 표기입니다. |
+| **입력 자료·매핑** | 입력 — Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
+| **자료·학습 처리 흐름** | 처리 — 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
+| **설정·지표·모델 출력** | 출력 — 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
 
 ### LEVEL 1 · 준비하고 확인할 것
 
 | 구분 | 동작·조건과 확인 범위 |
-| --- | --- |
-| 패키지·GPU·접근 준비 | Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. |
-| 전용 실험 경로 | 원래 PROJECT_ROOT는 /root/pbl2-main이며 전용 실험 폴더로 바꿉니다. |
-| COCO 추가 의존성 | COCO 분기는 fiftyone이 별도로 필요합니다. |
-| 노트북·셀 열람 순서 | 최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. |
-| 재생성 경로·원본 보존 | 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다. |
+| :---: | :--- |
+| **패키지·GPU·접근 준비** | Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. |
+| **전용 실험 경로** | 원래 PROJECT_ROOT는 /root/pbl2-main이며 전용 실험 폴더로 바꿉니다. |
+| **COCO 추가 의존성** | COCO 분기는 fiftyone이 별도로 필요합니다. |
+| **노트북·셀 열람 순서** | 최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. |
+| **재생성 경로·원본 보존** | 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다. |
 
 
 #### LEVEL 1 · 분할·학습·평가를 읽는 순서
 
 | 구분 | 동작·조건과 확인 범위 |
-| --- | --- |
-| 원본 분할 병합·재매핑 | 원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다. |
-| 상자 라벨·세그멘테이션 | YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다. |
-| 이름 불일치 fallback | 이름 매핑이 하나도 맞지 않으면 ID 정렬 순서 fallback이 있으므로 출력 매핑을 확인해야 합니다. |
-| 내용 중복 검출 부재 | 이 분할 코드에는 이미지 내용 중복 검출이 없습니다. |
-| 클래스별 시험 우선 배정 | 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. |
-| 잔여 자료 분할 | 남은 영상의 74%를 학습, 21%를 검증, 나머지를 테스트로 보냅니다. |
-| 분할 제목·실제 비율 | 따라서 셀 제목의 7:2:1이 실제 전체 비율은 아닙니다. |
-| 클래스별 학습 설정 | Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. |
-| 통합 미세조정 설정 | Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. |
-| 시험 기반 모델 선택 | 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다. |
-| 추론 설정 | 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. |
-| 장치 속도·보행 성능 | 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. |
-| 주의 문구의 의미 | `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다. |
-| 경로·접근·매핑 확인 | 1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다. |
-| 자료 준비·분할 확인 | 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다. |
-| 모델 선택·미세조정 | 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다. |
-| 클래스·장치 결과 확인 | 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다. |
+| :---: | :--- |
+| **원본 분할 병합·재매핑** | 원본별 train·valid·test 영상을 모은 뒤 공통 8 클래스로 라벨을 다시 매핑합니다. |
+| **상자 라벨·세그멘테이션** | YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합니다. |
+| **이름 불일치 fallback** | 이름 매핑이 하나도 맞지 않으면 ID 정렬 순서 fallback이 있으므로 출력 매핑을 확인해야 합니다. |
+| **내용 중복 검출 부재** | 이 분할 코드에는 이미지 내용 중복 검출이 없습니다. |
+| **클래스별 시험 우선 배정** | 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. |
+| **잔여 자료 분할** | 남은 영상의 74%를 학습, 21%를 검증, 나머지를 테스트로 보냅니다. |
+| **분할 제목·실제 비율** | 따라서 셀 제목의 7:2:1이 실제 전체 비율은 아닙니다. |
+| **클래스별 학습 설정** | Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. |
+| **통합 미세조정 설정** | Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. |
+| **시험 기반 모델 선택** | 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다. |
+| **추론 설정** | 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. |
+| **장치 속도·보행 성능** | 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. |
+| **주의 문구의 의미** | `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다. |
+| **경로·접근·매핑 확인** | 1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다. |
+| **자료 준비·분할 확인** | 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다. |
+| **모델 선택·미세조정** | 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다. |
+| **클래스·장치 결과 확인** | 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다. |
 
 
 ### LEVEL 1 · 결과와 주의할 범위
 
 | 구분 | 동작·조건과 확인 범위 |
-| --- | --- |
-| 동일 실행 설정·지표 | 클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. |
-| 시험·모델 선택 독립성 | 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. |
-| 위험 문구의 한계 | 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다. |
+| :---: | :--- |
+| **동일 실행 설정·지표** | 클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. |
+| **시험·모델 선택 독립성** | 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. |
+| **위험 문구의 한계** | 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다. |
 
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 다운로드 인증 실패 | 본인 환경변수·프로젝트·버전·이용 조건을 확인합니다. |
-| 클래스 ID 불일치 | class_map의 이름과 실제 원본 라벨을 대조합니다.<br>정렬 순서 fallback의 실행 여부를 확인합니다. |
-| 웹캠 창 표시 실패 | 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다. |
+| :---: | :--- |
+| **다운로드 인증 실패** | 본인 환경변수·프로젝트·버전·이용 조건을 확인합니다. |
+| **클래스 ID 불일치** | class_map의 이름과 실제 원본 라벨을 대조합니다.<br>정렬 순서 fallback의 실행 여부를 확인합니다. |
+| **웹캠 창 표시 실패** | 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다. |
 
 
 
@@ -108,9 +112,12 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 2 - Explorer
 
 ### LEVEL 2 · 목적과 구성의 연결
@@ -128,23 +135,29 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 ### LEVEL 2 · 입력에서 출력으로
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
-| 처리 | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
-| 출력 | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
+| :---: | :--- |
+| **입력** | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
+| **처리** | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
+| **출력** | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
 입력·처리·출력은 위의 같은 자료 흐름을 다른 단계에서 읽는 기준입니다. 처리 조건과 출력의 의미를 함께 확인합니다.
 
 ### LEVEL 2 · 설정과 처리 순서의 관계
 
-1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
+1.
+
+PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다.
 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다.
 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다.
 
-Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다.
 
-최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
+COCO 분기는 fiftyone이 별도로 필요합니다.
+
+최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다.
+
+병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
 
 #### LEVEL 2 · 분할·학습·평가를 읽는 순서
 
@@ -158,13 +171,17 @@ YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합�
 
 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. 남은 영상의 74%를 학습,21%를 검증, 나머지를 테스트로 보냅니다. 따라서 셀 제목의7:2:1이 실제 전체 비율은 아닙니다.
 
-Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
+Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다.
+
+테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
 
 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다.
 
 ### LEVEL 2 · 관측과 해석을 구분하기
 
-클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
+**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+
+테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
 **상황:** 다운로드 인증 실패
 
@@ -185,18 +202,25 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
 
-Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다.
 
-최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
+COCO 분기는 fiftyone이 별도로 필요합니다.
+
+최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다.
+
+병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
 
 #### LEVEL 3 · 분할·학습·평가를 읽는 순서
 
@@ -210,26 +234,32 @@ YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합�
 
 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. 남은 영상의 74%를 학습,21%를 검증, 나머지를 테스트로 보냅니다. 따라서 셀 제목의7:2:1이 실제 전체 비율은 아닙니다.
 
-Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
+Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다.
+
+테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
 
 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다.
 
 ### LEVEL 3 · 실제 사용·실험 순서
 
-1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
+1.
+
+PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다.
 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다.
 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다.
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
-| 처리 | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
-| 출력 | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
+| :---: | :--- |
+| **입력** | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
+| **처리** | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
+| **출력** | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
 ### LEVEL 3 · 결과와 실패를 확인하기
 
-클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
+**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+
+테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
 **상황:** 다운로드 인증 실패
 
@@ -260,9 +290,12 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 4 - Advanced
 
 ### LEVEL 4 · 설계 의도와 검토 경계
@@ -280,20 +313,24 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 ### LEVEL 4 · 이 차수 구현의 실제 근거
 
 | 파일 | 원문에 정의된 역할·구성 |
-| --- | --- |
-| [safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb) | 노트북 23개 셀 |
+| :--- | :--- |
+| **[safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb)** | 노트북 23개 셀 |
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
-| 처리 | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
-| 출력 | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
+| :---: | :--- |
+| **입력** | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
+| **처리** | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
+| **출력** | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+**Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.**
 
-최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
+원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+
+최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다.
+
+병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
 
 #### LEVEL 4 · 분할·학습·평가를 읽는 순서
 
@@ -307,11 +344,15 @@ YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합�
 
 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. 남은 영상의 74%를 학습,21%를 검증, 나머지를 테스트로 보냅니다. 따라서 셀 제목의7:2:1이 실제 전체 비율은 아닙니다.
 
-Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
+Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다.
+
+테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
 
 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다.
 
-클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
+클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다.
+
+위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
 **상황:** 다운로드 인증 실패
 
@@ -328,7 +369,9 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 ### LEVEL 4 · 재현과 전체 비교
 
-1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
+1.
+
+PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다.
 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다.
 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다.
@@ -340,9 +383,12 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](.) · [직전 비교·자료 범위](../../revisions/step-1.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
@@ -352,6 +398,9 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 [프로젝트](../../../README.md) · [전체 차수](../../REVISION_INDEX.md) · [원본 자료](../../../safewalk_train_v8_fixed%20%281%29.ipynb) · [다음: 실험 구성과 기록 →](../../revisions/step-2.md)
 
 <a name="-목적과-이-차수의-역할"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 목적과 이 차수의 역할
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
@@ -359,6 +408,9 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 핵심 기능과 보존 범위
 
 **항목:** 1
@@ -379,20 +431,28 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 
 <a name="-입력처리출력"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 단계 | 내용 |
-| --- | --- |
-| 입력 | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
-| 처리 | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
-| 출력 | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
+| :---: | :--- |
+| **입력** | Roboflow·COCO 계열 영상·라벨과 클래스 매핑 |
+| **처리** | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
+| **출력** | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 화면과 사용 흐름
 
-1. PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
+1.
+
+PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 2. 데이터 준비와 분할 셀의 출력 매핑·분할을 확인합니다.
 3. 클래스별 학습과 모델 선택 후 통합 미세조정을 진행합니다.
 4. 평가·추론 셀에서 실제 클래스별 결과와 장치별 시간을 확인합니다.
@@ -400,27 +460,40 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 <a name="structure"></a>
 
 <a name="-실제-자료-구성"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
-| --- | --- |
-| [safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb) | 자료 원문 |
+| :--- | :--- |
+| **[safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb)** | 자료 원문 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
-| --- | --- |
-| [safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb) | 노트북 23개 셀 |
+| :--- | :--- |
+| **[safewalk_train_v8_fixed (1).ipynb](../../../safewalk_train_v8_fixed%20%281%29.ipynb)** | 노트북 23개 셀 |
 
 <a name="setup"></a>
 
 <a name="-설치-환경과-실행사용법"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 설치 환경과 실행·사용법
 
-Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다. 원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+**Jupyter와 노트북 설치 셀의 패키지, GPU·CUDA 환경, 본인의 ROBOFLOW_API_KEY와 데이터셋 접근 권한을 준비합니다.**
 
-최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다. 병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
+원래 PROJECT_ROOT는/root/pbl2-main이며 전용 실험 폴더로 바꿉니다. COCO 분기는 fiftyone이 별도로 필요합니다.
+
+최상위 safewalk_train_v8_fixed (1).ipynb 또는 이 묶음의 해당 노트북을 Jupyter에서 열고 설정·데이터 매핑·GPU 확인 셀부터 순서대로 읽습니다.
+
+병합·분할 셀은 merged·processed·per_class 결과를 재생성하므로 이전 결과와 분리합니다.
 
 ### 분할·학습·평가를 읽는 순서
 
@@ -434,18 +507,28 @@ YOLO bbox의 5개 항목만 병합하고 세그멘테이션 라인은 제외합�
 
 볼라드·횡단보도는 각각 `min(100, 이미지 수의15%)`를 테스트로 우선 확보합니다. 남은 영상의 74%를 학습,21%를 검증, 나머지를 테스트로 보냅니다. 따라서 셀 제목의7:2:1이 실제 전체 비율은 아닙니다.
 
-Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다. 테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
+Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Phase2는 선택한 모델에서 전체 150epoch, lr0 =0.0005, patience =0으로 미세 조정합니다.
+
+테스트 결과로 시작 모델을 선택하므로 같은 시험 셋 최종 수치는 모델 선택과 독립된 평가가 아닙니다.
 
 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다.
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 처리 결과와 출력 읽기
 
-클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다. 테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
+**클래스별 results.csv의 epoch·precision·recall·mAP50·mAP50-95를 args.yaml과 함께 읽습니다.**
+
+테스트 값으로 Phase 2 시작 모델을 선택하므로 같은 시험 값은 모델 선택과 완전히 독립된 평가가 아닙니다. 위험 문구는 객체 종류 기반 표시이며 거리·충돌 예측 결과가 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 문제 해결
 
 **상황:** 다운로드 인증 실패
@@ -464,6 +547,9 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 직전 자료와 전체 비교
 
 이 자료의 보존 범위와 기준 파일을 연결합니다.
@@ -473,22 +559,27 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 추가·수정·삭제, 주석·공백·개행과 바이너리 크기·해시는 연결된 원래 비교 자료에서 확인합니다.
 
 <details>
-<summary>파일별 비교·크기·해시 자세히 보기</summary>
+<summary><strong>파일별 비교·크기·해시 자세히 보기</strong></summary>
 
 [전체 텍스트 차이](../../revisions/step-1.patch) · [파일별 크기·SHA-256](../../revisions/step-1-files.json)
 
 | 구분 | 파일 |
-| --- | --- |
-| 추가 | `safewalk_train_v8_fixed (1).ipynb` |
+| :---: | :--- |
+| **추가** | `safewalk_train_v8_fixed (1).ipynb` |
 
 </details>
 
 [프로젝트](../../../README.md) · [전체 차수](../../REVISION_INDEX.md) · [원본 자료](../../../safewalk_train_v8_fixed%20%281%29.ipynb) · [다음: 실험 구성과 기록 →](../../revisions/step-2.md)
 
 <a name="-이-자료-안내-폴더의-구성"></a>
+
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 이 자료 안내 폴더의 구성
 
-이 폴더는 원본 파일을 읽는 독립 안내입니다. 실행 코드 폴더를 복제하거나 원본을 옮기지 않았습니다.
+**이 폴더는 원본 파일을 읽는 독립 안내입니다.**
+
+실행 코드 폴더를 복제하거나 원본을 옮기지 않았습니다.
 
 [원본 파일 직접 열기](../../../safewalk_train_v8_fixed%20%281%29.ipynb) · [기존 설명 주소](../../revisions/step-1.md)
 
