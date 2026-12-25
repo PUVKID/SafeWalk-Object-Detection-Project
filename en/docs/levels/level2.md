@@ -13,3 +13,8 @@ The project brings several sources into a shared set of eight classes.
 Each box carries a location and a class.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
+
+## Source materials at this level
+
+- [Base notebook · Eight pedestrian-environment labels](../revisions/step-1.md#user-content-reading-level-2)
+- [Experiment configuration and run records](../revisions/step-2.md#user-content-reading-level-2)

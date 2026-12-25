@@ -2,13 +2,15 @@
 
 [프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=SafeWalk-Object-Detection-Project&view=doc&file=docs%2Frevisions%2Fstep-1.md)
 
-[한국어](step-1.md) · [English overview](../../en/README.md) · [LEVEL 1](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [LEVEL 2](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [LEVEL 3](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [LEVEL 4](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [LEVEL 5](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
-
 <!-- portfolio-doc-nav:end -->
 
 <a name="-기본-노트북"></a>
 
 # 기본 노트북
+
+[레벨 1 입문](../materials/001-step-1/README.md#user-content-reading-level-1) · [레벨 2 초급](../materials/001-step-1/README.md#user-content-reading-level-2) · [레벨 3 중급](../materials/001-step-1/README.md#user-content-reading-level-3) · [레벨 4 고급](../materials/001-step-1/README.md#user-content-reading-level-4) · [레벨 5 전문가](../materials/001-step-1/README.md#user-content-reading-level-5)
+
+[Level 1](../../en/docs/revisions/step-1.md#user-content-reading-level-1) · [Level 2](../../en/docs/revisions/step-1.md#user-content-reading-level-2) · [Level 3](../../en/docs/revisions/step-1.md#user-content-reading-level-3) · [Level 4](../../en/docs/revisions/step-1.md#user-content-reading-level-4) · [Level 5](../../en/docs/revisions/step-1.md#user-content-reading-level-5)
 
 <div align="center">
 

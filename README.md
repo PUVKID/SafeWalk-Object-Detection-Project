@@ -86,8 +86,8 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 
 | 차수·자료 | 자료 폴더·원본 | 상세 설명 · 직전 비교·범위 |
 | :---: | :--- | :--- |
-| **기본 노트북** | [자료 폴더](docs/materials/001-step-1) · [원본 파일](safewalk_train_v8_fixed%20%281%29.ipynb) | [상세 설명](docs/materials/001-step-1/README.md)<br>[전체 비교·범위](docs/revisions/step-1.patch) |
-| **실험 구성과 기록** | [자료 폴더](pbl2-main) | [상세 설명](docs/revisions/step-2.md)<br>[전체 비교·범위](docs/revisions/step-2.patch) |
+| **기본 노트북** | [자료 폴더](docs/materials/001-step-1) · [원본 파일](safewalk_train_v8_fixed%20%281%29.ipynb) | [한글 상세](docs/materials/001-step-1/README.md) · [English](en/docs/revisions/step-1.md)<br>[전체 비교·범위](docs/revisions/step-1.patch) |
+| **실험 구성과 기록** | [자료 폴더](pbl2-main) | [한글 상세](docs/revisions/step-2.md) · [English](en/docs/revisions/step-2.md)<br>[전체 비교·범위](docs/revisions/step-2.patch) |
 
 <a name="overview"></a>
 

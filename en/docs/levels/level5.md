@@ -13,3 +13,8 @@ Split by location or capture sequence when testing generalization.
 Nearby frames may otherwise make the test set unusually easy.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Source materials at this level
+
+- [Base notebook · Eight pedestrian-environment labels](../revisions/step-1.md#user-content-reading-level-5)
+- [Experiment configuration and run records](../revisions/step-2.md#user-content-reading-level-5)

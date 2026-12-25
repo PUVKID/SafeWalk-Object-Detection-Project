@@ -15,3 +15,8 @@ The detector marks objects in street scenes that matter to pedestrians.
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
 </div>
+
+## Source materials at this level
+
+- [Base notebook · Eight pedestrian-environment labels](../revisions/step-1.md#user-content-reading-level-1)
+- [Experiment configuration and run records](../revisions/step-2.md#user-content-reading-level-1)

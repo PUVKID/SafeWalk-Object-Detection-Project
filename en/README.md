@@ -92,8 +92,8 @@ Warning messages depend on the type of object detected; they do not calculate di
 
 | Revision or material | Folder or original | Details and comparison scope |
 | :--- | :--- | :--- |
-| **Base notebook** | [Material folder](../docs/materials/001-step-1) · [Original file](../safewalk_train_v8_fixed%20%281%29.ipynb) | [Details (Korean source)](../docs/materials/001-step-1/README.md)<br>[Full comparison and scope](../docs/revisions/step-1.patch) |
-| **Experiment configuration and records** | [Material folder](../pbl2-main) | [Details (Korean source)](../docs/revisions/step-2.md)<br>[Full comparison and scope](../docs/revisions/step-2.patch) |
+| **Base notebook** | [Material folder](../docs/materials/001-step-1) · [Original file](../safewalk_train_v8_fixed%20%281%29.ipynb) | [English reading guide](docs/revisions/step-1.md) · [Korean source](../docs/materials/001-step-1/README.md)<br>[Full comparison and scope](../docs/revisions/step-1.patch) |
+| **Experiment configuration and records** | [Material folder](../pbl2-main) | [English reading guide](docs/revisions/step-2.md) · [Korean source](../docs/revisions/step-2.md)<br>[Full comparison and scope](../docs/revisions/step-2.patch) |
 
 <a name="overview"></a>
 

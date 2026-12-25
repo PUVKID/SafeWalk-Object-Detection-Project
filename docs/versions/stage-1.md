@@ -2,29 +2,16 @@
 
 [프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=SafeWalk-Object-Detection-Project&view=doc&file=docs%2Fversions%2Fstage-1.md)
 
-[한국어](stage-1.md) · [English overview](../../en/README.md) · [LEVEL 1](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [LEVEL 2](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [LEVEL 3](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [LEVEL 4](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [LEVEL 5](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
-
 <!-- portfolio-doc-nav:end -->
 
 <a name="-기본-노트북-안내"></a>
 
 # 기본 노트북 안내
 
-<!-- user-levels:start -->
-<details>
-<summary><strong>읽기 수준 선택</strong></summary>
+[레벨 1 입문](../materials/001-step-1/README.md#user-content-reading-level-1) · [레벨 2 초급](../materials/001-step-1/README.md#user-content-reading-level-2) · [레벨 3 중급](../materials/001-step-1/README.md#user-content-reading-level-3) · [레벨 4 고급](../materials/001-step-1/README.md#user-content-reading-level-4) · [레벨 5 전문가](../materials/001-step-1/README.md#user-content-reading-level-5)
 
-| 레벨 | 읽는 목적 |
-| :---: | :--- |
-| **[LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| **[LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
-| **[LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
-| **[LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
-| **[LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
+[Level 1](../../en/docs/revisions/step-1.md#user-content-reading-level-1) · [Level 2](../../en/docs/revisions/step-1.md#user-content-reading-level-2) · [Level 3](../../en/docs/revisions/step-1.md#user-content-reading-level-3) · [Level 4](../../en/docs/revisions/step-1.md#user-content-reading-level-4) · [Level 5](../../en/docs/revisions/step-1.md#user-content-reading-level-5)
 
-</details>
-<!-- user-levels:end -->
-
-[이 자료의 목적·기능·환경·사용법·결과·전체 비교 →](../revisions/step-1.md)
+[기본 노트북 상세](../materials/001-step-1/README.md) · [전체 비교](../revisions/step-1.patch)
 
 같은 자료의 연결 안내입니다.
