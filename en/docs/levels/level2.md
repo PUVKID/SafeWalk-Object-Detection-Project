@@ -8,6 +8,17 @@
 
 # SafeWalk · Level 2 — Explorer
 
+## Follow the dataset and training flow
+
+| Stage | What changes |
+| --- | --- |
+| Label mapping | Dataset-specific names and IDs map to eight shared classes. |
+| Merge and split | Five-field YOLO bounding-box rows are used; segmentation rows are excluded. Source splits are pooled and then split again. |
+| Training | Individual-class runs precede joint fine-tuning from a selected starting model. |
+| Evaluation | Read configuration and metric records from the same run before comparing results. |
+
+The experiment notes separate Phase 1 class-specific training from the Phase 2 joint fine-tuning configuration.
+
 The project brings several sources into a shared set of eight classes.
 
 Each box carries a location and a class.

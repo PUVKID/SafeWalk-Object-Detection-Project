@@ -8,6 +8,13 @@
 
 # SafeWalk · Level 3 — Practitioner
 
+## Match the settings to a run
+
+1. Read the class-name/ID mapping output before using merged labels.
+2. Check the reported split counts. Bollards and crosswalks have a forced test allocation capped at 100 images and 15% per class. The rest use the documented 74% training, 21% validation and remainder testing settings.
+3. Pair the configuration file and epoch results for the same run. Read precision, recall, mAP50 and mAP50–95 with their epoch and split.
+4. Treat video inference and exports as separate tasks that require the matching weights and environment.
+
 **Inspect sample boxes after merging labels.**
 
 Verify the class index against the final class list before running evaluation.

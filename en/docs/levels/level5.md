@@ -8,6 +8,12 @@
 
 # SafeWalk · Level 5 — Expert
 
+## Bound the generalization claim
+
+Phase 1 test scores help select the starting model for Phase 2. Evaluation on the same test set therefore does not provide an independent assessment after model selection.
+
+For a separate generalization check, use an independent holdout. Group nearby frames by capture sequence or location and inspect duplicate content across splits. These are proposed checks rather than completed results. The example class-based cautions do not demonstrate distance estimation, collision prediction or pedestrian safety.
+
 Split by location or capture sequence when testing generalization.
 
 Nearby frames may otherwise make the test set unusually easy.

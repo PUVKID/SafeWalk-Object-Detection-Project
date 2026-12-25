@@ -8,6 +8,12 @@
 
 # SafeWalk · Level 1 — Beginner
 
+## Read what the detector marks
+
+The notebook combines pedestrian-environment datasets under eight labels: bicycle, kickboard, bollard, car, motorcycle, stairs, crosswalk and people. A predicted box locates an instance of a class for inspection.
+
+The separate experiment folder holds configuration and run records for the same eight-class task. A class label or caution message does not establish collision prediction or real-world pedestrian safety.
+
 The detector marks objects in street scenes that matter to pedestrians.
 
 <div align="center">
