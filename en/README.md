@@ -66,11 +66,11 @@ Check the mapping output and original distributions.
 
 For bollards and crosswalks, min(100,15%) is first allocated to testing for each class. Remaining images are split into 74%/21%/remainder for train/val/test.
 
-Phase1 test scores select the Phase2 starting model, so final results on that same test set are not independent of model selection.
+Phase 1 test scores select the Phase 2 starting model, so final results on that same test set are not independent of model selection.
 
 Model names and target values should not be interpreted as demonstrated pedestrian-safety outcomes.
 
-Phase1 uses YOLOv8x·640·AdamW·15~40 epochs per class. Phase2 is configured for 150 epochs·lr0 =0.0005·patience =0.
+Phase 1 uses YOLOv8x, 640-pixel input, AdamW and 15–40 epochs per class. Phase 2 is configured for 150 epochs, with `lr0=0.0005` and `patience=0`.
 
 Read epoch·precision·recall·mAP50·mAP50–95 together with args.yaml and results.csv from the same actual run.
 
