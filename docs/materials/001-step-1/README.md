@@ -23,7 +23,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 프로젝트 전체의 설명은 [레벨 1 · 입문](../../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)부터 [레벨 5 · 전문가](../../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)까지 같은 범위로 연결됩니다.
 
 <details open>
-<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
+<summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
 <div id="reading-level-1"></div>
 
@@ -104,7 +104,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 </details>
 
 <details>
-<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
+<summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
 <div id="reading-level-2"></div>
 
@@ -192,7 +192,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 </details>
 
 <details>
-<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
+<summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
 <div id="reading-level-3"></div>
 
@@ -278,7 +278,7 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 </details>
 
 <details>
-<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
+<summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
 <div id="reading-level-4"></div>
 
@@ -370,7 +370,7 @@ PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
+<summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
 <div id="reading-level-5"></div>
 
