@@ -24,7 +24,15 @@ Phase 1 configures 15–40 epochs by class. Phase 2 configures 150 epochs of joi
 
 ## LEVEL 3 · Practitioner
 
-Read the args.yaml and results.csv from the same run. Use the available epoch, precision, recall, mAP50 and mAP50–95 values together. Inference, video demonstrations and exports require their own environment and weights.
+The notebook first reserves test images for the bollard and crosswalk classes. Each reservation is capped at 100 images and at 15% of the images available for that class, rounded down. An image selected for both classes enters the test set once.
+
+| Split | Allocation after the reservation |
+| --- | --- |
+| Training | 74% of the remaining images, rounded down |
+| Validation | 21% of the remaining images, rounded down |
+| Test | The rest of the remaining images plus the reserved images |
+
+The percentages for training and validation use the remaining images as their denominator. Read the args.yaml and results.csv from the same run to compare epoch, precision, recall, mAP50 and mAP50–95. Inference, video demonstrations and exports require their own environment and weights.
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous: base notebook](step-1.md#user-content-reading-level-3)
 
