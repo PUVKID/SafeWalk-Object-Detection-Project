@@ -28,7 +28,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 ## LEVEL 1 - Beginner
 
-[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-1)
+[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-1) · [다음 · 실험 구성과 기록](../../revisions/step-2.md#user-content-reading-level-1)
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
@@ -109,7 +109,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 ## LEVEL 2 - Explorer
 
-[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-2)
+[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-2) · [다음 · 실험 구성과 기록](../../revisions/step-2.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 목적과 구성의 연결
 
@@ -197,7 +197,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 ## LEVEL 3 - Practitioner
 
-[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-3)
+[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-3) · [다음 · 실험 구성과 기록](../../revisions/step-2.md#user-content-reading-level-3)
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
@@ -283,7 +283,7 @@ Phase 1은 클래스별 15~40 epoch, Phase 2는 선택한 모델에서 전체 15
 
 ## LEVEL 4 - Advanced
 
-[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-4)
+[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-4) · [다음 · 실험 구성과 기록](../../revisions/step-2.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
@@ -375,7 +375,7 @@ PROJECT_ROOT·접근정보·클래스 매핑을 확인합니다.
 
 ## LEVEL 5 - Expert
 
-[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-5)
+[English · same level](../../../en/docs/revisions/step-1.md#user-content-reading-level-5) · [다음 · 실험 구성과 기록](../../revisions/step-2.md#user-content-reading-level-5)
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](.) · [직전 비교·자료 범위](../../revisions/step-1.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
