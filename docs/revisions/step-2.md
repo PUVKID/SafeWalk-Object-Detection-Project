@@ -389,7 +389,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -421,7 +421,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 | **처리** | 클래스 통합 → 데이터 분할 → 클래스별 학습 → 통합 미세조정 → 평가 |
 | **출력** | 학습 설정 YAML·에폭별 CSV·평가/추론·모델 출력 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -432,7 +432,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 3. 현재 노트북과 이전 도커 버전 노트북을 구분해 셀·설정 차이를 읽습니다.
 4. 저장된 에폭 지표를 확인하고 새로운 학습 출력과 섞지 않습니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -455,7 +455,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 | **[safewalk_train_v8_fixed (1).ipynb](../../pbl2-main/safewalk_train_v8_fixed%20%281%29.ipynb)** | 노트북 23개 셀 |
 | **[safewalk_train_v8_fixed (1)_이전도커버전.ipynb](../../pbl2-main/safewalk_train_v8_fixed%20%281%29_%EC%9D%B4%EC%A0%84%EB%8F%84%EC%BB%A4%EB%B2%84%EC%A0%84.ipynb)** | 노트북 23개 셀 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -485,7 +485,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 추론 설정은 conf0.4·IoU0.45·640·최대 50개 탐지입니다. 속도 측정은 무작위 이미지 한 장에 준비 10회와 반복 100회를 적용한 장치별 측정이며 실시간 보행 안전 성능과 다릅니다. `SafeWalkDetector`의 주의 문구는 객체 종류에 따른 표시이고 거리·충돌 예측값은 아닙니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -511,7 +511,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 **확인할 내용:** 설치 셀의 headless OpenCV와 GUI 표시용 환경 차이를 확인합니다.
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 
