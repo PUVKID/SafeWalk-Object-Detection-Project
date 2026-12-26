@@ -39,7 +39,7 @@
 | 구분 | 동작·조건과 확인 범위 |
 | :---: | :--- |
 | **공통 탐지 클래스** | bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다. |
-| **클래스별·통합 학습** | Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1~11의 검증 지표가 기록돼 있습니다. |
+| **클래스별·통합 학습** | Phase 1의 설정은 클래스별 15–40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1–11의 검증 지표가 기록돼 있습니다. |
 | **실제 자료 분할** | 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. |
 | **표제·실제 분할 차이** | 표제의 7:2:1과 실제 배정은 다릅니다. |
 | **추론·내보내기 준비** | 추론·영상 데모·내보내기 경로는 학습과 별도이며 실제 장치 환경과 가중치가 필요합니다. |
@@ -116,7 +116,7 @@
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
 
 
-Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1~11의 검증 지표가 기록돼 있습니다.
+Phase 1의 설정은 클래스별 15–40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1–11의 검증 지표가 기록돼 있습니다.
 
 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. 표제의 7:2:1과 실제 배정은 다릅니다.
 
@@ -259,7 +259,7 @@ Phase1은 YOLOv8x·640·AdamW로 클래스별 15~40epoch를 구성합니다. Pha
 
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
 
-Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1~11의 검증 지표가 기록돼 있습니다.
+Phase 1의 설정은 클래스별 15–40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1–11의 검증 지표가 기록돼 있습니다.
 
 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. 표제의 7:2:1과 실제 배정은 다릅니다.
 
@@ -285,7 +285,7 @@ Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조�
 bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공통 8 클래스로 통합합니다.
 
 
-Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1~11의 검증 지표가 기록돼 있습니다.
+Phase 1의 설정은 클래스별 15–40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1–11의 검증 지표가 기록돼 있습니다.
 
 데이터 분할은 강제 테스트 배정 후 남은 영상 74% 학습·21% 검증·나머지 테스트입니다. 표제의 7:2:1과 실제 배정은 다릅니다.
 
@@ -399,7 +399,7 @@ bicycle·kickboard·bollard·car·motorcycle·stairs·crosswalk·people을 공�
 
 **항목:** 2
 
-**이 차수에서 확인할 내용:** Phase 1의 설정은 클래스별 15~40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1~11의 검증 지표가 기록돼 있습니다.
+**이 차수에서 확인할 내용:** Phase 1의 설정은 클래스별 15–40 epoch이고, Phase 2 통합 미세 조정의 설정은 150 epoch입니다. 공개 통합 모델 CSV에는 epoch 1–11의 검증 지표가 기록돼 있습니다.
 
 **항목:** 3
 
