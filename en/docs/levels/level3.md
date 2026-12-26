@@ -11,7 +11,7 @@
 ## Match the settings to a run
 
 1. Read the class-name/ID mapping output before using merged labels.
-2. Check the reported split counts. Bollards and crosswalks have a forced test allocation capped at 100 images and 15% per class. The rest use the documented 74% training, 21% validation and remainder testing settings.
+2. Check the reported split counts. For each of the bollard and crosswalk classes, the notebook first reserves up to 100 images and up to 15% of the available class images, rounded down. An image reserved for both classes is counted once. Of the remaining images, 74% go to training and 21% to validation, both rounded down. The test split combines the reserved images with those left over.
 3. Pair the configuration file and epoch results for the same run. Read precision, recall, mAP50 and mAP50–95 with their epoch and split.
 4. Treat video inference and exports as separate tasks that require the matching weights and environment.
 
