@@ -64,7 +64,7 @@ Original train/valid/test data are pooled and split again. There is no content-d
 
 Check the mapping output and original distributions.
 
-For bollards and crosswalks, min(100,15%) is first allocated to testing for each class. Remaining images are split into 74%/21%/remainder for train/val/test.
+For bollards and crosswalks separately, the notebook rounds down 15% of the images labeled with that class and reserves up to 100 images for testing. If the same image is selected for both classes, it appears once in the test set. Of the remaining image count, the notebook rounds down 74% for training and 21% for validation. The remaining images go to testing.
 
 Phase 1 test scores select the Phase 2 starting model, so final results on that same test set are not independent of model selection.
 
@@ -248,7 +248,7 @@ Data merge/split cells delete and recreate results under `merged`, `processed`, 
 
 **Stage:** Test allocation
 
-**Code setting:** First allocate `min(100, 해당 이미지 수의 15%)` (100 or 15% of that class's images, whichever is smaller) for bollards and crosswalks separately
+**Code setting:** Reserve `min(100, floor(class image count × 0.15))` images for each of the bollard and crosswalk classes
 
 **Stage:** Split the remainder
 

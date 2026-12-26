@@ -24,7 +24,7 @@ Dataset-specific class names map to a shared set of IDs before training. The mer
 
 ## LEVEL 3 · Practitioner
 
-Bollards and crosswalks each have a forced test allocation capped at 100 images and 15% of available images. Remaining images use the 74% training and 21% validation settings, with the rest assigned to testing. The notebook cell title says 7:2:1.
+For bollards and crosswalks separately, the notebook rounds down 15% of the images labeled with that class and reserves up to 100 images for testing. If the same image is selected for both classes, it appears once in the test set. Of the remaining image count, the notebook rounds down 74% for training and 21% for validation. The remaining images go to testing. The notebook cell title says 7:2:1.
 
 [Same level in Korean](../../../docs/materials/001-step-1/README.md#user-content-reading-level-3) · [Next: experiment records](step-2.md#user-content-reading-level-3)
 
