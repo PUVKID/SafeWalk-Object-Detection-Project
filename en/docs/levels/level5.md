@@ -10,7 +10,7 @@
 
 ## Bound the generalization claim
 
-Phase 1 test scores help select the starting model for Phase 2. Evaluation on the same test set therefore does not provide an independent assessment after model selection.
+Phase 1 compares AP50 on class-specific subsets from the overall test split. Phase 2 tries the highest-scoring available weights first. Its final evaluation uses the overall test split, including images used for model selection. Match each per-class result to its evaluated class ID before relying on the printed class labels, especially when a class has no test labels.
 
 For a separate generalization check, use an independent holdout. Group nearby frames by capture sequence or location and inspect duplicate content across splits. These are proposed checks rather than completed results. The example class-based cautions do not demonstrate distance estimation, collision prediction or pedestrian safety.
 

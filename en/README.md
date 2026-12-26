@@ -66,13 +66,13 @@ Check the mapping output and original distributions.
 
 For bollards and crosswalks separately, the notebook rounds down 15% of the images labeled with that class and reserves up to 100 images for testing. If the same image is selected for both classes, it appears once in the test set. Of the remaining image count, the notebook rounds down 74% for training and 21% for validation. The remaining images go to testing.
 
-Phase 1 test scores select the Phase 2 starting model, so final results on that same test set are not independent of model selection.
+Phase 1 computes AP50 on class-specific subsets drawn from the overall test split. The highest available score is tried first for the Phase 2 starting weights. The final evaluation uses the overall test split, which contains images used for model selection.
 
 Model names and target values should not be interpreted as demonstrated pedestrian-safety outcomes.
 
 Phase 1 uses YOLOv8x, 640-pixel input, AdamW and 15–40 epochs per class. Phase 2 is configured for 150 epochs, with `lr0=0.0005` and `patience=0`.
 
-Read epoch·precision·recall·mAP50·mAP50–95 together with args.yaml and results.csv from the same actual run.
+Read args.yaml alongside results.csv from the same run. The published CSV files contain validation metrics logged during training. The joint model CSV contains 11 data rows, for epochs 1–11. The notebook configures 150 epochs and has a separate final test cell. That cell uses fixed v7 reference values and does not recalculate them.
 
 Inference conf 0.4·IoU 0.45·640·max_det 50 and the 10 warm-up/100 timed repetitions are separate from training settings and test performance.
 
@@ -288,7 +288,7 @@ Each source dataset's train·valid·test data are pooled and split again; the sp
 
 `SafeWalkDetector` displays caution messages for detected bicycles, kick scooters, cars, and motorcycles. It does not calculate distance or predict collision risk. TensorRT conversion is a separate step that creates an FP16 engine in a CUDA environment. Use speed results from the device you actually ran.
 
-The notebook sets target accuracy and processing speed.
+The timing cell repeats one randomly generated 640×640 image for 10 warm-up and 100 timed calls. The resulting speed applies to that device and inference setup.
 
 Evaluating actual pedestrian safety requires device-specific processing speed, per-class detection performance, and validation in real pedestrian environments.
 

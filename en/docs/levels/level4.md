@@ -12,7 +12,7 @@
 
 Review the actual class mapping before training. If name mapping fails entirely, the sorted-ID fallback requires verification. Pre-existing train, validation and test splits are pooled before splitting again, and the notebook does not check duplicate image content.
 
-The historical timing recipe uses one randomly selected image, ten warm-up iterations and one hundred timed repetitions. Keep that recipe and device configuration with any reported time. It does not describe a field test.
+The historical timing recipe repeatedly uses one randomly generated 640×640 image, with ten warm-up calls and one hundred timed calls. Keep that recipe and device configuration with any reported time. It does not describe a field test.
 
 Check coordinate conversions after resize and padding.
 

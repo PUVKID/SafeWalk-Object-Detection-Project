@@ -17,7 +17,7 @@
 | Training | Individual-class runs precede joint fine-tuning from a selected starting model. |
 | Evaluation | Read configuration and metric records from the same run before comparing results. |
 
-The experiment notes separate Phase 1 class-specific training from the Phase 2 joint fine-tuning configuration.
+The experiment notes separate Phase 1 class-specific training from the Phase 2 joint fine-tuning configuration. For the starting weights, Phase 2 first tries the available Phase 1 candidate with the highest AP50 on its class-specific test subset.
 
 The project brings several sources into a shared set of eight classes.
 
