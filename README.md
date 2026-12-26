@@ -112,7 +112,7 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -156,7 +156,7 @@ flowchart LR
     F --> G[평가와 모델 출력]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -186,7 +186,7 @@ flowchart LR
 
 데이터셋별 `class_map`에서 비슷한 이름의 라벨을 공통 클래스로 매핑합니다. 예를 들어 보행자 표기나 계단·횡단보도의 여러 명칭을 통합하므로, 실제 다운로드한 버전의 라벨과 매핑이 일치하는지 확인해야 합니다.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -211,7 +211,7 @@ COCO 다운로드 분기는 `fiftyone.zoo`를 사용하지만 첫 설치 셀의 
 
 데이터 병합·분할 셀은 기존 `merged`, `processed`, `per_class` 하위 결과를 지우고 다시 만드므로, `PROJECT_ROOT`를 전용 실험 폴더로 지정하고 이전 결과를 분리해 두세요.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-데이터-구성과-클래스"></a>
 

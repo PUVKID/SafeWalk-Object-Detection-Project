@@ -118,7 +118,7 @@ The starting model is chosen using test results. Performance evaluation independ
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -164,7 +164,7 @@ flowchart LR
     F --> G[Evaluation and model outputs]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a name="-저장소-구성"></a>
 
@@ -194,7 +194,7 @@ The notebook's default model is YOLOv8x, with a branch that selects batch size a
 
 Each dataset's `class_map` maps similar label names to common classes. For example, different pedestrian, stair, and crosswalk labels are combined, so verify that the mapping matches labels in the downloaded dataset version.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -221,7 +221,7 @@ Prepare that additional dependency before using this branch.
 
 Data merge/split cells delete and recreate results under `merged`, `processed`, and `per_class`. Set `PROJECT_ROOT` to a dedicated experiment folder and keep previous results separately.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-데이터-구성과-클래스"></a>
 
