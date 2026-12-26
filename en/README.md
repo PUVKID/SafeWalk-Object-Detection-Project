@@ -27,11 +27,11 @@ This project combines multiple datasets to detect 8 classes in pedestrian enviro
 
 | Level | What this guide covers |
 | :--- | :--- |
-| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | Unfamiliar terms, actual behavior, examples, and common misunderstandings. |
-| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Connections between inputs, processing, outputs, features, and revision changes. |
-| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and failure checks. |
-| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, validation boundaries, and implementation choices. |
-| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | See what the detector marks with boxes in street scenes. |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Read the position and class attached to each predicted box. |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Check class indices against the final class list before evaluation. |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Inspect detections of small or partially hidden objects separately. |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Review the data split for nearby frames that could inflate test results. |
 
 Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
