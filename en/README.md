@@ -72,7 +72,7 @@ Model names and target values should not be interpreted as demonstrated pedestri
 
 Phase 1 uses YOLOv8x, 640-pixel input, AdamW and 15–40 epochs per class. Phase 2 is configured for 150 epochs, with `lr0=0.0005` and `patience=0`.
 
-Read args.yaml alongside results.csv from the same run. The published CSV files contain validation metrics logged during training. The joint model CSV contains 11 data rows, for epochs 1–11. The notebook configures 150 epochs and has a separate final test cell. That cell uses fixed v7 reference values and does not recalculate them.
+Read args.yaml alongside results.csv from the same run. The published CSV files contain validation metrics logged during training. The joint model CSV contains 11 data rows, for epochs 1–11. The notebook configures 150 epochs and has a separate final test cell. When run, the final evaluation cell computes v8 metrics on the test split. It uses 0.652 as the fixed v7 mAP50 reference. The public notebook does not store output for that cell.
 
 Inference conf 0.4·IoU 0.45·640·max_det 50 and the 10 warm-up/100 timed repetitions are separate from training settings and test performance.
 

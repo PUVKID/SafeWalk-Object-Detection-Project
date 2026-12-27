@@ -16,7 +16,7 @@ The experiment folder preserves configurations and records for reading the noteb
 
 ## LEVEL 2 · Explorer
 
-Phase 1 configures 15–40 epochs by class. Phase 2 configures 150 epochs of joint fine-tuning. The published joint-training CSV contains validation rows for epochs 1–11. A separate notebook cell evaluates the test split.
+Phase 1 configures 15–40 epochs by class. Phase 2 configures 150 epochs of joint fine-tuning. The published joint-training CSV contains validation rows for epochs 1–11. When run, the final evaluation cell computes v8 metrics on the test split. It uses 0.652 as the fixed v7 mAP50 reference. The public notebook does not store output for that cell.
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous: base notebook](step-1.md#user-content-reading-level-2)
 
