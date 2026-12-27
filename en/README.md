@@ -86,7 +86,7 @@ Warning messages depend on the type of object detected; they do not calculate di
 
 ## Browse revisions and materials
 
-[**All revisions and file changes →** (Korean source)](../docs/REVISION_INDEX.md)
+[**All revisions and file changes →** (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 | Revision or material | Folder or original | Details and comparison scope |
 | :--- | :--- | :--- |

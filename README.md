@@ -80,7 +80,7 @@ COCO 분기는 fiftyone이 필요하고 웹캠 GUI에는 headless OpenCV와 다�
 
 ## 차수와 자료 둘러보기
 
-[**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md)
+[**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 | 차수·자료 | 자료 폴더·원본 | 상세 설명 · 직전 비교·범위 |
 | :---: | :--- | :--- |
