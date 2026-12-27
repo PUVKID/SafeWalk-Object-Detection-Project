@@ -144,6 +144,11 @@ SafeWalk는 보행 환경을 구성하는 여덟 종류의 객체를 YOLO로 탐
 | **변환 경로** | 노트북의 추론·내보내기 실험 구성 |
 | **영상 데모** | `SafeWalkDetector`의 웹캠·동영상·이미지 폴더 추론 |
 
+![흐름도 · Roboflow 등 탐지 데이터 → 클래스 이름 통합 → COCO 데이터 → 공통 8클래스 데이터 → 클래스별 학습 → 통합 미세조정 → 평가와 모델 출력](docs/images/portfolio-flow/407a49daa56991e5.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
     A[Roboflow 등 탐지 데이터] --> C[클래스 이름 통합]
@@ -153,6 +158,8 @@ flowchart LR
     E --> F[통합 미세조정]
     F --> G[평가와 모델 출력]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 

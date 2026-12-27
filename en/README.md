@@ -152,6 +152,11 @@ It includes converting class labels from datasets such as Roboflow and COCO into
 | **Conversion workflow** | Inference and export experiments in the notebook |
 | **Video demo** | Webcam, video, and image-folder inference through `SafeWalkDetector` |
 
+![Flow diagram · Detection data including Roboflow → Unify class names → COCO data → Common 8-class data → Per-class training → Joint fine-tuning → Evaluation and model outputs](../docs/images/portfolio-flow/f88e6a362653e4be.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Detection data including Roboflow] --> C[Unify class names]
@@ -161,6 +166,8 @@ flowchart LR
     E --> F[Joint fine-tuning]
     F --> G[Evaluation and model outputs]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
