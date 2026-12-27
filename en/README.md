@@ -32,8 +32,6 @@ This project combines multiple datasets to detect 8 classes in pedestrian enviro
 | **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Check class indices against the final class list before evaluation. |
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Inspect detections of small or partially hidden objects separately. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Review the data split for nearby frames that could inflate test results. |
-
-Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
 
 **Technical field:** Computer vision › Deep-learning object detection › Multiple datasets combined into 8 classes
